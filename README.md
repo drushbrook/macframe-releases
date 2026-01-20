@@ -47,7 +47,7 @@ With Macframe, you can:
 4. Wait for MVS to boot (status bar shows "Ready" when done)
 5. Press Enter at the terminal to start a TSO session
 
-**Default TSO users:** HERC01, HERC02, HERC03, HERC04 (password same as username)
+**Default TSO user:** HERC01 (password: CUL8TR)
 
 ---
 

@@ -8,7 +8,7 @@ Run MVS 3.8J on your Mac with a single click. No configuration required.
 
 ## Download
 
-**[Download Macframe v1.0](https://github.com/vitorallo/macframe-releases/releases/latest)**
+**[Download the latest release of Macframe](https://github.com/vitorallo/macframe-releases/releases/latest)**
 
 - macOS 13.0+ (Ventura or later)
 - Apple Silicon (M1/M2/M3) native

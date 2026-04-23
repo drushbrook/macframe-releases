@@ -22,7 +22,7 @@ Once the files are in place, you must apply the update within the MVS environmen
 1.  Launch **Macframe** and perform a standard **IPL** (Initial Program Load) to boot MVS.
 2.  Once the system is up and you have access to the **Macframe Console**, type the following command and press Enter:
     ```text
-    /devinit 00c update.txt
+    devinit 00c update.txt
     ```
 
 #### **Step 4: Verification**
